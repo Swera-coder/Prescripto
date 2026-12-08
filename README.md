@@ -1,12 +1,21 @@
-# React + Vite
+# Prescripto - Online Doctor Appointment Booking Web App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack web application where patients can book doctor appointments online.
 
-Currently, two official plugins are available:
+## Features
+- Patient can search doctor, view profile and book appointment
+- Doctor Panel: Manage appointments and availability
+- Admin Panel: Add / remove doctors and manage appointments
+- Secure Login / Signup with JWT
+- Online Payment Integration
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Tech Stack
+- Frontend: React.js, Tailwind CSS
+- Backend: Node.js, Express.js
+- Database: MongoDB
 
-## Expanding the ESLint configuration
+## How To Run
+1. Frontend: npm install -> npm run dev
+2. Backend: npm install -> npm start
 
-If you are developing a production application, we recommend using TypeScript and enable type-aware lint rules. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Developed By: Swera - BSIT Final Year Project 
